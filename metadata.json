@@ -1,0 +1,8 @@
+{
+  "name": "Remix Motion Grafik News...",
+  "description": "Rekreasi animasi motion grafik paper-cutout stop-motion Ayam Itu Dinosaurus yang dibangun sepenuhnya dengan kode SVG, Motion, dan Web Audio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

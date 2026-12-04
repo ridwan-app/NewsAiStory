@@ -1,0 +1,57 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-display: 'Bricolage Grotesque', 'Trebuchet MS', system-ui, sans-serif;
+  --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+.stage-font-display {
+  font-family: var(--font-display), system-ui, sans-serif;
+}
+
+.stage-font-mono {
+  font-family: var(--font-mono), monospace;
+}
+
+/* Custom timeline range slider */
+input[type="range"].timeline-scrubber {
+  -webkit-appearance: none;
+  appearance: none;
+  background: transparent;
+  cursor: pointer;
+}
+
+input[type="range"].timeline-scrubber::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 14px;
+  width: 14px;
+  border-radius: 9999px;
+  background: #c2410c;
+  border: 2px solid #ffffff;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
+  margin-top: -4px;
+  transition: transform 150ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+input[type="range"].timeline-scrubber::-webkit-slider-thumb:hover {
+  transform: scale(1.2);
+}
+
+input[type="range"].timeline-scrubber::-webkit-slider-runnable-track {
+  height: 6px;
+  border-radius: 9999px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
